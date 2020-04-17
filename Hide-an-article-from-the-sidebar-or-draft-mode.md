@@ -49,7 +49,7 @@ Then rebuilt in prod mode
 
 Actually, they are exactly the same:
 
-- `draft` is a string to follow [the blog convention](https://github.com/loadimpact/new.blog.io/pull/16).
+- `draft` is a string.
 
 - keep at least 1 `draft` flag with any value among `.md` entries to prevent build errors from graphql
 - do not use this flag at high level entries (look at example above with `k6-ws`)
