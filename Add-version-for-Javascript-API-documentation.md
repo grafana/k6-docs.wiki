@@ -13,7 +13,8 @@ Let's say the `v0.33` is released and we want to add docs for it and make it the
 
 1. Make sure that `src/data/markdown/docs/02 javascript api` contains the `v0.32` docs you want to archive.
 
-2. Prepare for running `archive-js-api-version.sh` 
+2. Prepare for running `archive-js-api-version.sh`
+ 
 - Add exec permission:  `chmode +x ./archive-js-api-version.sh
 - Make sure you have installed the dependencies: `rsync`, `sed`, and `find` commands. 
 
