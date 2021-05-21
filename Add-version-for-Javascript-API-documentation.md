@@ -20,11 +20,17 @@ Let's say the `v0.33` is released and we want to add docs for it and make it the
 
 3. Run `npm run archive-version v0.32` 
 This script will
-* create a new folder inside `src/data/markdown/versioned-js-api` named `v0.32`
-* copy the content of `src/data/markdown/docs/02 javascript api` there.
-* replace internal links in `md` files for javascript api section to point to `v0.32` pages.
-* if any Javascript API pages have custom `slug` set in the `frontmatter`, the value would also be updated to include version number.
+- create a new folder inside `src/data/markdown/versioned-js-api` named `v0.32`
+- copy the content of `src/data/markdown/docs/02 javascript api` there.
+- replace internal links in `md` files for javascript api section to point to `v0.32` pages.
+- if any Javascript API pages have custom `slug` set in the `frontmatter`, the value would also be updated to include version number.
 
 4. Go to `src/utils/versioning.js` and add `v0.32` to `SUPPORTED_VERSIONS`. Set `LATEST_VERSION = v0.33`.
 
-5. Add docs for `v0.33` to `src/data/markdown/docs/02 javascript api`
+5. Clean the cache and test it.
+
+- `gatsby clean`
+- `npm start`
+
+
+6. Now, you can add the new docs for `v0.33` to `src/data/markdown/docs/02 javascript api` or merge open PRs for `v0.33`.
