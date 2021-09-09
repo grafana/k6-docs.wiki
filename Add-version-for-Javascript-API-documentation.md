@@ -16,7 +16,7 @@ Let's say the `v0.33` is released and we want to add docs for it and make it the
 2. Prepare for running `archive-js-api-version.sh`
  
 - Add exec permission:  `chmod +x ./archive-js-api-version.sh`
-- Make sure you have installed the `archive-js-api-version.sh` dependencies: the commands `sed` and `find`. 
+- Make sure you have installed the `archive-js-api-version.sh` dependencies. 
 
 3. Run `npm run archive-version v0.32` 
 This script will
